@@ -1,0 +1,210 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Aventura en el Pueblo! - Invitación Especial</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Pantallas del juego -->
+    <div class="screen" id="start-screen">
+        <div class="game-container">
+            <div class="cartoon-header">
+                <h1><i class="fas fa-star"></i> ¡AVENTURA EN EL PUEBLO! <i class="fas fa-star"></i></h1>
+                <div class="sparkles">
+                    <div class="sparkle"></div>
+                    <div class="sparkle"></div>
+                    <div class="sparkle"></div>
+                </div>
+            </div>
+            
+            <div class="characters-animation">
+                <div class="character boy" id="boy-character">
+                    <div class="char-speech">¡Hola!</div>
+                </div>
+                <div class="character girl" id="girl-character">
+                    <div class="char-speech">¡Hola!</div>
+                </div>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn start-btn" id="start-btn">
+                    <i class="fas fa-play-circle"></i> ¡COMENZAR AVENTURA!
+                </button>
+                <button class="btn music-btn" id="music-btn">
+                    <i class="fas fa-volume-up"></i> MÚSICA: ON
+                </button>
+            </div>
+            
+            <div class="instructions">
+                <p><i class="fas fa-mouse-pointer"></i> ¡Haz clic en las opciones para avanzar!</p>
+                <p><i class="fas fa-heart"></i> Una invitación muy especial</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="screen" id="game-screen">
+        <div class="game-container">
+            <div class="game-scene">
+                <div class="scene-background">
+                    <div class="sun"></div>
+                    <div class="cloud"></div>
+                    <div class="cloud" style="right: 20%; top: 15%;"></div>
+                    <div class="mountain"></div>
+                    <div class="house"></div>
+                    <div class="tree"></div>
+                    <div class="tree" style="right: 20%;"></div>
+                </div>
+                
+                <div class="dialog-box">
+                    <div class="dialog-text" id="dialog-text">
+                        ¡Hola! Soy Stiven el novio de su hija 😊
+                    </div>
+                    <div class="dialog-avatar">
+                        <div class="avatar boy-avatar"></div>
+                    </div>
+                </div>
+                
+                <div class="options-container" id="options-container">
+                    <button class="option">¡Hola! ¿Qué tal estás?</button>
+                    <button class="option">¿En qué puedo ayudarte?</button>
+                </div>
+            </div>
+            
+            <div class="game-controls">
+                <div class="progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                    <div class="progress-text">AVENTURA: <span id="progress-text">1/5</span></div>
+                </div>
+                
+                <div class="control-buttons">
+                    <button class="btn back-btn" id="back-btn">
+                        <i class="fas fa-undo"></i> VOLVER
+                    </button>
+                    <button class="btn music-btn" id="music-btn-game">
+                        <i class="fas fa-volume-up"></i> MÚSICA
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="screen" id="invitation-screen">
+        <div class="game-container">
+            <div class="invitation-card">
+                <div class="card-header">
+                    <h2><i class="fas fa-scroll"></i> INVITACIÓN OFICIAL <i class="fas fa-scroll"></i></h2>
+                    <div class="ribbon"></div>
+                </div>
+                
+                <div class="card-content">
+                    <div class="invitation-icon">
+                        <i class="fas fa-map-marked-alt fa-bounce"></i>
+                    </div>
+                    
+                    <div class="invitation-message">
+                        <p class="greeting">✨ Estimada mamá de mi novia ✨</p>
+                        
+                        <div class="message-box">
+                            <p>¡Quisiera pedirle respetuosamente su permiso para una aventura especial!</p>
+                            <p class="highlight">Su hija está invitada a un viaje familiar a un hermoso pueblo tranquilo llamado taminango 🏞️</p>
+                            <p>Será un viaje en familia, supervisado y seguro, donde todos nos cuidaremos mutuamente 👨‍👩‍👧‍👦</p>
+                            <p>¡Prometo ser responsable y asegurarme de que sea una experiencia maravillosa! ✨</p>
+                        </div>
+                        
+                        <div class="invitation-details">
+                            <div class="detail">
+                                <i class="fas fa-calendar-check"></i>
+                                <span>Fecha a coordinar</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-car-side"></i>
+                                <span>Transporte seguro</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-home-heart"></i>
+                                <span>Alojamiento familiar</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-shield-heart"></i>
+                                <span>Cuidado responsable</span>
+                            </div>
+                        </div>
+                        
+                        <p class="signature">
+                            Con mucho respeto y cariño,<br>
+                            <span class="signature-name">El novio de su hija Alexander</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="card-actions">
+                    <button class="btn accept-btn" id="accept-btn">
+                        <i class="fas fa-heart-circle-check"></i> ¡SÍ, DOY MI PERMISO! 🎉
+                    </button>
+                    <button class="btn restart-btn" id="restart-btn">
+                        <i class="fas fa-redo"></i> LEER DE NUEVO
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="screen" id="celebration-screen">
+        <div class="game-container">
+            <div class="celebration">
+                <div class="confetti-container">
+                    <div class="confetti"></div>
+                    <div class="confetti"></div>
+                    <div class="confetti"></div>
+                    <div class="confetti"></div>
+                    <div class="confetti"></div>
+                </div>
+                
+                <div class="celebration-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                
+                <h2 class="celebration-title">¡PERMISO CONCEDIDO! 🎊</h2>
+                
+                <div class="celebration-message">
+                    <p>✨ ¡MUCHAS GRACIAS POR SU CONFIANZA! ✨</p>
+                    <p>Su apoyo significa el mundo para nosotros 🌍</p>
+                    <p>Prometo cuidar a su hija como un tesoro ya que rso es para mi 💎</p>
+                    <p>¡Esta aventura será inolvidable! 🚗💨</p>
+                </div>
+                
+                <div class="celebration-characters">
+                    <div class="celebration-character boy-celebrate"></div>
+                    <div class="celebration-character girl-celebrate"></div>
+                </div>
+                
+                <div class="celebration-actions">
+                    <button class="btn return-btn" id="return-btn">
+                        <i class="fas fa-home"></i> VOLVER AL INICIO
+                    </button>
+                    <button class="btn share-btn" id="share-btn">
+                        <i class="fas fa-share-alt"></i> COMPARTIR ALEGRÍA
+                    </button>
+                </div>
+                
+                <div class="final-message">
+                    <p><i class="fas fa-heart"></i> ¡Gracias por confiar en mí! <i class="fas fa-heart"></i></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Música de fondo -->
+    <audio id="background-music" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-clear-sky-479.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
